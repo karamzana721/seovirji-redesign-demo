@@ -1,0 +1,1238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEO Virji — Niche-Exclusive SEO &amp; AI Search Growth Agency</title>
+  <meta name="description" content="SEO Virji partners with only ONE business per niche globally. Dominate Google Search, Local Maps, and AI Search (ChatGPT & Gemini) with 15-day video reporting.">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --ink-muted: #475569;
+      --navy: #0b1120;
+      --navy-2: #131c31;
+      --brand: #059669;
+      --brand-hover: #047857;
+      --brand-soft: #ecfdf5;
+      --whatsapp: #16a34a;
+      --accent: #0284c7;
+      --amber: #d97706;
+      --danger: #dc2626;
+      --danger-soft: #fef2f2;
+      --border: #e2e8f0;
+      --radius: 16px;
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+      --shadow-lg: 0 18px 40px rgba(15, 23, 42, 0.12);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .container {
+      inline-size: min(1200px, calc(100% - 2rem));
+      margin-inline: auto;
+    }
+
+    /* Top Exclusivity & Instant Contact Strip */
+    .top-bar {
+      background: var(--navy);
+      color: #e2e8f0;
+      font-size: 0.875rem;
+      padding-block: 0.55rem;
+      border-block-end: 1px solid rgba(255,255,255,0.08);
+    }
+    .top-bar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .exclusivity-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 600;
+      color: #6ee7b7;
+    }
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .top-actions a, .top-actions button {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      background: none;
+      border: 0;
+      cursor: pointer;
+      padding: 0;
+      font-size: 0.875rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .top-actions a:hover, .top-actions button:hover { color: #6ee7b7; }
+
+    /* Sticky Responsive Navbar */
+    .site-header {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      border-block-end: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-block: 0.85rem;
+    }
+    .brand-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 1.3rem;
+      letter-spacing: -0.02em;
+    }
+    .logo-mark {
+      inline-size: 2.35rem;
+      block-size: 2.35rem;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #059669, #0284c7);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      font-size: 1rem;
+    }
+    .brand-sub {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--brand);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.35rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--ink-muted);
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding-block: 0.3rem;
+      border-block-end: 2px solid transparent;
+    }
+    .nav-links a:hover,
+    .nav-links a[aria-current="page"] {
+      color: var(--ink);
+      border-block-end-color: var(--brand);
+    }
+
+    .header-ctas {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+    .menu-toggle {
+      display: none;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.5rem 0.75rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.72rem 1.25rem;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: var(--brand);
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(5, 150, 105, 0.24);
+    }
+    .btn-primary:hover { background: var(--brand-hover); }
+    .btn-whatsapp {
+      background: #16a34a;
+      color: #fff;
+    }
+    .btn-whatsapp:hover { background: #15803d; }
+    .btn-outline {
+      background: #fff;
+      color: var(--ink);
+      border-color: var(--border);
+    }
+    .btn-outline:hover { border-color: var(--ink-muted); background: #f1f5f9; }
+
+    /* Hero Section */
+    .hero {
+      background: radial-gradient(circle at 85% 15%, rgba(5, 150, 105, 0.22), transparent 42%),
+                  radial-gradient(circle at 15% 80%, rgba(2, 132, 199, 0.2), transparent 45%),
+                  var(--navy);
+      color: #fff;
+      padding-block: clamp(3rem, 6vw, 5.25rem);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: clamp(2rem, 4vw, 3.5rem);
+      align-items: center;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(110, 231, 183, 0.35);
+      color: #6ee7b7;
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-block-end: 1.1rem;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 1.3rem + 2.4vw, 3.35rem);
+      line-height: 1.14;
+      margin: 0 0 1.1rem;
+      letter-spacing: -0.025em;
+    }
+    .hero h1 span {
+      color: #34d399;
+    }
+    .hero-lead {
+      color: #cbd5e1;
+      font-size: clamp(1rem, 0.95rem + 0.3vw, 1.15rem);
+      margin: 0 0 1.75rem;
+      max-inline-size: 58ch;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-block-end: 2rem;
+    }
+    .trust-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      padding-block-start: 1.5rem;
+      border-block-start: 1px solid rgba(255,255,255,0.12);
+    }
+    .metric-val {
+      font-size: clamp(1.35rem, 1.1rem + 1vw, 1.85rem);
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.2;
+    }
+    .metric-lbl {
+      font-size: 0.82rem;
+      color: #94a3b8;
+    }
+
+    /* Interactive Niche Exclusivity + Free Audit Card */
+    .audit-card {
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 20px;
+      padding: clamp(1.35rem, 2.5vw, 2rem);
+      box-shadow: 0 24px 55px rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(255,255,255,0.15);
+    }
+    .audit-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-block-end: 0.5rem;
+    }
+    .audit-card h2 {
+      font-size: 1.3rem;
+      margin: 0;
+    }
+    .live-dot {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--brand);
+      background: var(--brand-soft);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+    }
+    .live-dot::before {
+      content: "";
+      inline-size: 8px;
+      block-size: 8px;
+      border-radius: 50%;
+      background: var(--brand);
+    }
+    .audit-sub {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+      margin: 0 0 1.15rem;
+    }
+
+    .field { margin-block-end: 0.95rem; }
+    .field label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.88rem;
+      margin-block-end: 0.2rem;
+    }
+    .hint {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      margin-block-end: 0.3rem;
+    }
+    .field input, .field select, .field textarea {
+      inline-size: 100%;
+      padding: 0.7rem 0.85rem;
+      border-radius: 10px;
+      border: 1.5px solid #cbd5e1;
+      font: inherit;
+      font-size: 0.95rem;
+      background: #fff;
+      color: var(--ink);
+    }
+    .error-msg {
+      display: none;
+      color: var(--danger);
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-block-start: 0.3rem;
+    }
+    :is(input, select, textarea):is(:user-invalid, .user-invalid-fallback) {
+      border-color: var(--danger);
+      background: var(--danger-soft);
+    }
+    :is(input, select, textarea):is(:user-invalid, .user-invalid-fallback) + .error-msg {
+      display: block;
+    }
+    :is(input, select, textarea):user-valid {
+      border-color: var(--brand);
+    }
+
+    .audit-result {
+      margin-block-start: 1rem;
+      padding: 1rem;
+      border-radius: 12px;
+      background: var(--brand-soft);
+      border: 1px solid #a7f3d0;
+      font-size: 0.9rem;
+    }
+
+    /* Sections */
+    .section {
+      padding-block: clamp(3.25rem, 6vw, 5rem);
+    }
+    .section-alt { background: #fff; }
+    .section-head {
+      text-align: center;
+      max-inline-size: 680px;
+      margin-inline: auto;
+      margin-block-end: 2.5rem;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--brand);
+      background: var(--brand-soft);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      margin-block-end: 0.65rem;
+    }
+    .section-head h2 {
+      font-size: clamp(1.65rem, 1.25rem + 1.6vw, 2.4rem);
+      margin: 0 0 0.7rem;
+      line-height: 1.2;
+    }
+    .section-head p {
+      color: var(--ink-muted);
+      margin: 0;
+    }
+
+    /* Services Interactive Filter & Cards */
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.55rem;
+      margin-block-end: 2rem;
+    }
+    .filter-btn {
+      padding: 0.55rem 1rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--ink-muted);
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+    .filter-btn[aria-pressed="true"] {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.35rem;
+    }
+    .service-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.6rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-lg);
+    }
+    .service-icon {
+      inline-size: 2.85rem;
+      block-size: 2.85rem;
+      border-radius: 12px;
+      background: var(--brand-soft);
+      color: var(--brand);
+      display: grid;
+      place-items: center;
+      font-size: 1.35rem;
+      margin-block-end: 1rem;
+    }
+    .service-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: #e0f2fe;
+      padding: 0.2rem 0.6rem;
+      border-radius: 6px;
+      margin-block-end: 0.6rem;
+    }
+    .service-card h3 {
+      margin: 0 0 0.55rem;
+      font-size: 1.2rem;
+    }
+    .service-card p {
+      color: var(--ink-muted);
+      font-size: 0.94rem;
+      margin: 0 0 1rem;
+    }
+    .deliverables {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1.25rem;
+      font-size: 0.88rem;
+    }
+    .deliverables li {
+      padding-block: 0.25rem;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+    .deliverables li::before {
+      content: "✓";
+      color: var(--brand);
+      font-weight: 900;
+    }
+
+    /* Why Niche-Exclusive + 15-Day Reporting */
+    .usp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+    .usp-box {
+      background: var(--navy);
+      color: #fff;
+      padding: 1.75rem;
+      border-radius: var(--radius);
+    }
+    .usp-box h3 {
+      margin: 0.5rem 0;
+      color: #6ee7b7;
+      font-size: 1.15rem;
+    }
+    .usp-box p {
+      margin: 0;
+      color: #cbd5e1;
+      font-size: 0.93rem;
+    }
+
+    /* ROI & Lead Growth Estimator */
+    .roi-panel {
+      background: linear-gradient(135deg, #0b1120, #16233d);
+      color: #fff;
+      border-radius: 22px;
+      padding: clamp(1.5rem, 3.5vw, 2.75rem);
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 2rem;
+      align-items: center;
+    }
+    .roi-controls label {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 700;
+      margin-block-end: 0.4rem;
+      font-size: 0.92rem;
+    }
+    .roi-controls input[type="range"] {
+      inline-size: 100%;
+      accent-color: #10b981;
+      margin-block-end: 1.2rem;
+    }
+    .roi-output {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.16);
+      border-radius: 16px;
+      padding: 1.5rem;
+      text-align: center;
+    }
+    .roi-big {
+      font-size: clamp(2rem, 1.4rem + 2vw, 2.9rem);
+      font-weight: 900;
+      color: #34d399;
+      line-height: 1.1;
+      margin-block: 0.35rem;
+    }
+
+    /* Direct Contact Hub */
+    .contact-banner {
+      background: var(--brand-soft);
+      border: 2px solid #a7f3d0;
+      border-radius: 22px;
+      padding: clamp(1.5rem, 3vw, 2.5rem);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .site-footer {
+      background: var(--navy);
+      color: #94a3b8;
+      padding-block: 2.5rem;
+      font-size: 0.9rem;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    /* Floating Dual WhatsApp + Live Chat Widget */
+    .floating-dock {
+      position: fixed;
+      inset-block-end: 1.25rem;
+      inset-inline-end: 1.25rem;
+      z-index: 50;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 0.65rem;
+    }
+    .dock-row {
+      display: flex;
+      gap: 0.65rem;
+    }
+    .fab-whatsapp, .fab-chat {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.8rem 1.15rem;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      border: 0;
+      cursor: pointer;
+      color: #fff;
+      text-decoration: none;
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.28);
+    }
+    .fab-whatsapp { background: #16a34a; }
+    .fab-chat { background: var(--navy); border: 1px solid rgba(255,255,255,0.18); }
+
+    .chat-box {
+      inline-size: min(360px, calc(100dvw - 2rem));
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: 0 22px 50px rgba(15, 23, 42, 0.28);
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+    .chat-box[hidden] { display: none; }
+    .chat-head {
+      background: var(--navy);
+      color: #fff;
+      padding: 0.95rem 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .chat-messages {
+      padding: 1rem;
+      max-block-size: 250px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      background: #f8fafc;
+    }
+    .msg {
+      padding: 0.65rem 0.85rem;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      max-inline-size: 86%;
+    }
+    .msg-agent {
+      background: #fff;
+      border: 1px solid var(--border);
+      align-self: flex-start;
+    }
+    .msg-user {
+      background: var(--brand);
+      color: #fff;
+      align-self: flex-end;
+    }
+    .quick-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      padding: 0.5rem 1rem;
+      background: #f8fafc;
+      border-block-start: 1px solid var(--border);
+    }
+    .quick-pill {
+      font-size: 0.76rem;
+      padding: 0.3rem 0.6rem;
+      border-radius: 999px;
+      background: #fff;
+      border: 1px solid #cbd5e1;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .chat-input-row {
+      display: flex;
+      gap: 0.45rem;
+      padding: 0.7rem;
+      background: #fff;
+      border-block-start: 1px solid var(--border);
+    }
+    .chat-input-row input {
+      flex: 1;
+      padding: 0.55rem 0.75rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font: inherit;
+      font-size: 0.88rem;
+    }
+
+    dialog {
+      border: 0;
+      border-radius: 20px;
+      padding: 0;
+      inline-size: min(520px, calc(100dvw - 2rem));
+      box-shadow: 0 25px 60px rgba(15, 23, 42, 0.35);
+    }
+    dialog::backdrop {
+      background: rgba(15, 23, 42, 0.6);
+      backdrop-filter: blur(3px);
+    }
+    .modal-body { padding: 1.75rem; }
+
+    @media (max-width: 920px) {
+      .hero-grid, .roi-panel { grid-template-columns: 1fr; }
+      .menu-toggle { display: inline-flex; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        inset-block-start: 100%;
+        inset-inline: 0;
+        background: #fff;
+        flex-direction: column;
+        padding: 1rem;
+        border-block-end: 1px solid var(--border);
+        box-shadow: var(--shadow-lg);
+      }
+      .nav-links.is-open { display: flex; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span class="exclusivity-pill">🔒 Niche-Exclusive Guarantee: We Partner With Only 1 Business Per Niche Globally</span>
+      <div class="top-actions">
+        <a href="https://wa.me/923000000000?text=Hi%20SEO%20Virji%2C%20I%27d%20like%20a%20free%20SEO%20audit%20and%20to%20check%20if%20my%20niche%20is%20available." target="_blank" rel="noopener">💬 Direct WhatsApp Desk</a>
+        <button type="button" id="topChatTrigger">⚡ Start Live Chat (Online)</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo">
+        <span class="logo-mark" aria-hidden="true">SV</span>
+        <span>
+          SEO Virji
+          <span class="brand-sub">seovirji.com • Growth &amp; AEO</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary">
+        <button type="button" class="menu-toggle" id="mobileMenuBtn" aria-expanded="false" aria-controls="primaryNav">
+          ☰ Menu
+        </button>
+        <ul class="nav-links" id="primaryNav">
+          <li><a href="#services" aria-current="page">SEO Services</a></li>
+          <li><a href="#exclusivity">Niche Exclusivity</a></li>
+          <li><a href="#roi-calculator">Lead Calculator</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-ctas">
+        <a class="btn btn-whatsapp" href="https://wa.me/923000000000?text=Hi%20Mehdi%2C%20I%20want%20to%20grow%20my%20organic%20leads%20with%20SEO%20Virji." target="_blank" rel="noopener">WhatsApp Us</a>
+        <a class="btn btn-primary" href="#audit-form">Free SEO Audit</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">★ Global Niche-Exclusive SEO &amp; AI Search Optimization</div>
+          <h1>Turn Google &amp; AI Search Into Your <span>#1 Lead Engine</span>—While Locking Out Competitors.</h1>
+          <p class="hero-lead">
+            Unlike agencies that rank 5 competing companies in the same market, <strong>SEO Virji</strong> works with strictly <strong>one business per sub-niche</strong>. Get dedicated senior SEO execution, 15-day video reports, and direct WhatsApp access.
+          </p>
+          <div class="hero-actions">
+            <a href="#audit-form" class="btn btn-primary">Claim Free Video SEO Audit →</a>
+            <button type="button" class="btn btn-outline" id="heroChatBtn">💬 Ask an SEO Expert Live</button>
+          </div>
+
+          <div class="trust-metrics">
+            <div>
+              <div class="metric-val">1 / Niche</div>
+              <div class="metric-lbl">Strict Competitor Lock-Out</div>
+            </div>
+            <div>
+              <div class="metric-val">Every 15 Days</div>
+              <div class="metric-lbl">Transparent Video Reports</div>
+            </div>
+            <div>
+              <div class="metric-val">Google + AI</div>
+              <div class="metric-lbl">SEO, AEO &amp; GEO Visibility</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Conversion-Optimized Niche Check & Audit Form -->
+        <div class="audit-card" id="audit-form">
+          <div class="audit-card-header">
+            <h2>Check Niche &amp; Request Audit</h2>
+            <span class="live-dot">Slots Open</span>
+          </div>
+          <p class="audit-sub">See if your industry slot is open and receive a personalized 5-minute video SEO &amp; AI visibility breakdown.</p>
+
+          <form id="leadForm" novalidate>
+            <div class="field">
+              <label for="websiteUrl">Your Website URL</label>
+              <span id="url-hint" class="hint">Example: https://yourcompany.com</span>
+              <input type="url" id="websiteUrl" name="websiteUrl" required placeholder="https://yourbusiness.com" aria-describedby="url-hint" data-error="url-error">
+              <div id="url-error" class="error-msg"><span role="img" aria-label="Error">❌</span> Please enter a valid website URL starting with https:// or http://.</div>
+            </div>
+
+            <div class="field">
+              <label for="businessNiche">Your Business Niche &amp; Target City/Country</label>
+              <input type="text" id="businessNiche" name="businessNiche" required minlength="3" placeholder="e.g. Cosmetic Dentistry in London / SaaS CRM" data-error="niche-error">
+              <div id="niche-error" class="error-msg"><span role="img" aria-label="Error">❌</span> Please enter your industry niche (at least 3 characters).</div>
+            </div>
+
+            <div class="field">
+              <label for="contactInfo">Work Email or WhatsApp Number</label>
+              <span id="contact-hint" class="hint">Where we should send your custom video audit</span>
+              <input type="text" id="contactInfo" name="contactInfo" required minlength="6" placeholder="you@company.com or +1 555 234 5678" aria-describedby="contact-hint" data-error="contact-error">
+              <div id="contact-error" class="error-msg"><span role="img" aria-label="Error">❌</span> Please provide your email address or WhatsApp number.</div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="inline-size:100%; padding-block:0.85rem;">
+              Verify Niche Availability &amp; Get Free Audit
+            </button>
+          </form>
+
+          <div id="auditConfirmation" class="audit-result" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Full-Stack Organic Growth</span>
+          <h2>SEO Services Engineered for Qualified Inquiries</h2>
+          <p>We focus on buyer-intent keywords, technical speed, and AI search citations that convert visitors into paying clients—not vanity traffic.</p>
+        </div>
+
+        <div class="filter-tabs" role="group" aria-label="Filter SEO Services">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All Core Services (5)</button>
+          <button type="button" class="filter-btn" data-filter="leads" aria-pressed="false">Local &amp; Lead Gen</button>
+          <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">AI Search (AEO / GEO)</button>
+          <button type="button" class="filter-btn" data-filter="technical" aria-pressed="false">Technical &amp; Authority</button>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+          <article class="service-card" data-cat="ai leads">
+            <div>
+              <div class="service-icon" aria-hidden="true">🤖</div>
+              <span class="service-tag">2026 High-Demand</span>
+              <h3>AI Search Optimization (AEO &amp; GEO)</h3>
+              <p>Get your brand recommended directly inside ChatGPT, Google AI Overviews, Gemini, and Perplexity when buyers ask for the best provider.</p>
+              <ul class="deliverables">
+                <li>Entity &amp; Knowledge Graph schema markup</li>
+                <li>Conversational answer-engine content structuring</li>
+                <li>Brand citation &amp; AI visibility tracking</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-outline service-inquire" data-service="AI Search Optimization (AEO & GEO)">Inquire About AEO / GEO →</button>
+          </article>
+
+          <article class="service-card" data-cat="leads">
+            <div>
+              <div class="service-icon" aria-hidden="true">📍</div>
+              <span class="service-tag">Fastest Local Calls</span>
+              <h3>Local SEO &amp; Google Maps Dominance</h3>
+              <p>Capture ready-to-buy "near me" customers across Google Business Profile and localized service landing pages.</p>
+              <ul class="deliverables">
+                <li>Top-3 Google Map Pack optimization</li>
+                <li>Location-specific conversion landing pages</li>
+                <li>Local citation consistency &amp; review velocity</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-outline service-inquire" data-service="Local SEO & Google Maps">Inquire About Local SEO →</button>
+          </article>
+
+          <article class="service-card" data-cat="technical">
+            <div>
+              <div class="service-icon" aria-hidden="true">⚡</div>
+              <span class="service-tag">Core Foundation</span>
+              <h3>Technical SEO &amp; Site Speed Architecture</h3>
+              <p>Eliminate crawl bottlenecks, indexing drops, and slow Core Web Vitals holding back your rankings and conversion rate.</p>
+              <ul class="deliverables">
+                <li>Full crawl, indexation &amp; canonical audit</li>
+                <li>Core Web Vitals (LCP, INP, CLS) optimization</li>
+                <li>Clean internal linking &amp; structured data</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-outline service-inquire" data-service="Technical SEO Audit & Fixes">Inquire About Technical SEO →</button>
+          </article>
+
+          <article class="service-card" data-cat="leads">
+            <div>
+              <div class="service-icon" aria-hidden="true">🎯</div>
+              <span class="service-tag">Commercial Intent</span>
+              <h3>On-Page &amp; Revenue Content Strategy</h3>
+              <p>Build authoritative service pages and comparison hubs around high-intent queries buyers search right before inquiring.</p>
+              <ul class="deliverables">
+                <li>Competitor keyword gap &amp; buyer-intent mapping</li>
+                <li>Conversion-copy &amp; semantic topic clusters</li>
+                <li>CTR-optimized titles, meta &amp; FAQ blocks</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-outline service-inquire" data-service="On-Page & Content SEO">Inquire About On-Page SEO →</button>
+          </article>
+
+          <article class="service-card" data-cat="technical">
+            <div>
+              <div class="service-icon" aria-hidden="true">🔗</div>
+              <span class="service-tag">Domain Trust</span>
+              <h3>White-Hat Link Building &amp; Authority</h3>
+              <p>Earn clean, niche-relevant editorial backlinks and digital PR mentions that build lasting domain authority safely.</p>
+              <ul class="deliverables">
+                <li>Vetted real-traffic niche placements (zero spam)</li>
+                <li>Anchor-text safety &amp; toxic link protection</li>
+                <li>Topical authority &amp; brand mention growth</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-outline service-inquire" data-service="Link Building & Authority">Inquire About Link Building →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Niche Exclusivity & 15-Day Workflow -->
+    <section class="section section-alt" id="exclusivity">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">The SEO Virji Difference</span>
+          <h2>Why Growth-Focused Founders Choose SEO Virji</h2>
+          <p>Complete transparency, zero conflict of interest, and direct access to your dedicated specialist.</p>
+        </div>
+
+        <div class="usp-grid">
+          <div class="usp-box">
+            <div style="font-size:1.8rem;" aria-hidden="true">🛡️</div>
+            <h3>1. Global Niche Exclusivity</h3>
+            <p>Once you partner with SEO Virji, we lock your sub-niche. We never work with your direct competitors—100% of our strategy is built to help you win your market.</p>
+          </div>
+          <div class="usp-box">
+            <div style="font-size:1.8rem;" aria-hidden="true">🎥</div>
+            <h3>2. 15-Day Video Reports</h3>
+            <p>No confusing 40-page automated PDFs. Every 15 days you receive a clear walkthrough video showing exact work completed, ranking movement, and qualified inquiries generated.</p>
+          </div>
+          <div class="usp-box">
+            <div style="font-size:1.8rem;" aria-hidden="true">💬</div>
+            <h3>3. Direct WhatsApp &amp; Dedicated Expert</h3>
+            <p>Skip ticket queues and account managers. Communicate directly on WhatsApp or live chat with the senior SEO strategist executing your growth roadmap.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Lead & Revenue Growth Calculator -->
+    <section class="section" id="roi-calculator">
+      <div class="container">
+        <div class="roi-panel">
+          <div class="roi-controls">
+            <span class="eyebrow" style="background:rgba(16,185,129,0.2);color:#6ee7b7;">Interactive SEO Lead Estimator</span>
+            <h2 style="margin:0.4rem 0 0.8rem;font-size:clamp(1.5rem,1.2rem+1.4vw,2.1rem);">Estimate Your Monthly Organic Inquiry Potential</h2>
+            <p style="color:#cbd5e1;margin:0 0 1.4rem;font-size:0.95rem;">Adjust your target monthly search traffic and average customer value to see what top-3 search &amp; AI visibility can generate.</p>
+
+            <label for="trafficRange">
+              <span>Target Monthly High-Intent Visitors</span>
+              <strong id="trafficVal">2,500 visitors/mo</strong>
+            </label>
+            <input type="range" id="trafficRange" min="500" max="15000" step="500" value="2500">
+
+            <label for="convRange">
+              <span>Website Inquiry Conversion Rate</span>
+              <strong id="convVal">3.5%</strong>
+            </label>
+            <input type="range" id="convRange" min="1" max="8" step="0.5" value="3.5">
+          </div>
+
+          <div class="roi-output" aria-live="polite">
+            <div style="font-size:0.88rem;color:#cbd5e1;text-transform:uppercase;letter-spacing:0.06em;font-weight:700;">Projected Monthly Inquiries</div>
+            <div class="roi-big" id="projectedLeads">88 Leads / mo</div>
+            <p style="color:#cbd5e1;font-size:0.9rem;margin:0.5rem 0 1.25rem;">Combined Google Organic + Local Map Pack + AI Search referrals</p>
+            <a href="#audit-form" class="btn btn-primary" style="inline-size:100%;">Lock Your Niche &amp; Capture These Leads →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instant WhatsApp & Live Chat Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-banner">
+          <div style="max-inline-size: 600px;">
+            <span class="eyebrow">Direct Access — Zero Friction</span>
+            <h2 style="margin:0.3rem 0 0.5rem;font-size:clamp(1.45rem,1.2rem+1.2vw,2rem);">Prefer Talking Directly on WhatsApp or Live Chat?</h2>
+            <p style="margin:0;color:var(--ink-muted);">Message Mehdi &amp; the SEO Virji team right now to check if your niche is open and get honest recommendations for your website.</p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:0.8rem;">
+            <a class="btn btn-whatsapp" href="https://wa.me/923000000000?text=Hi%20SEO%20Virji%2C%20I%20visited%20seovirji.com%20and%20want%20to%20discuss%20SEO%20for%20my%20business." target="_blank" rel="noopener">💬 Message on WhatsApp</a>
+            <button type="button" class="btn btn-primary" id="bottomChatBtn">⚡ Open Live Chat Now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:#fff;font-size:1.05rem;">SEO Virji (seovirji.com)</strong>
+        <div>Global Niche-Exclusive SEO &amp; AI Search Optimization Agency</div>
+      </div>
+      <div style="display:flex;gap:1.25rem;flex-wrap:wrap;">
+        <a href="#services" style="color:#cbd5e1;text-decoration:none;">Services</a>
+        <a href="#exclusivity" style="color:#cbd5e1;text-decoration:none;">1-Per-Niche Policy</a>
+        <a href="#audit-form" style="color:#cbd5e1;text-decoration:none;">Free SEO Audit</a>
+        <a href="https://wa.me/923000000000" target="_blank" rel="noopener" style="color:#6ee7b7;text-decoration:none;font-weight:700;">WhatsApp Desk</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Service Inquiry Modal Dialog -->
+  <dialog id="inquiryDialog" aria-labelledby="dialogTitle">
+    <div class="modal-body">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-block-end:0.75rem;">
+        <h3 id="dialogTitle" style="margin:0;font-size:1.25rem;">Inquire About SEO Service</h3>
+        <button type="button" id="closeDialogBtn" style="background:none;border:0;font-size:1.35rem;cursor:pointer;" aria-label="Close modal">✕</button>
+      </div>
+      <p id="dialogSubtitle" style="color:var(--ink-muted);font-size:0.92rem;margin:0 0 1rem;"></p>
+      <div style="display:grid;gap:0.75rem;">
+        <a id="dialogWhatsappLink" href="#" target="_blank" rel="noopener" class="btn btn-whatsapp">💬 Discuss This Service on WhatsApp</a>
+        <button type="button" id="dialogScrollAudit" class="btn btn-primary">📋 Request Free Video Audit Instead</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Persistent Floating WhatsApp + Live Chat Widget -->
+  <div class="floating-dock" aria-label="Quick Contact Options">
+    <section class="chat-box" id="liveChatBox" aria-label="SEO Virji Live Chat" hidden>
+      <div class="chat-head">
+        <div>
+          <strong style="display:block;font-size:0.95rem;">SEO Virji Live Desk</strong>
+          <span style="font-size:0.76rem;color:#6ee7b7;">● Online — Typical reply under 2 mins</span>
+        </div>
+        <button type="button" id="closeChatBtn" style="background:none;border:0;color:#fff;font-size:1.2rem;cursor:pointer;" aria-label="Minimize live chat">✕</button>
+      </div>
+      <div class="chat-messages" id="chatMessages">
+        <div class="msg msg-agent">👋 Hi! Welcome to <strong>SEO Virji</strong>. Want to check if your business niche is still available or request a free SEO audit?</div>
+      </div>
+      <div class="quick-pills">
+        <button type="button" class="quick-pill" data-q="Is my niche still available?">Is my niche open?</button>
+        <button type="button" class="quick-pill" data-q="How much do SEO packages cost?">Pricing &amp; Plans</button>
+        <button type="button" class="quick-pill" data-q="I'd like a free SEO & AI search audit.">Free Video Audit</button>
+      </div>
+      <form class="chat-input-row" id="chatForm">
+        <label for="chatInput" class="visually-hidden">Type your message</label>
+        <input type="text" id="chatInput" placeholder="Type your question..." required>
+        <button type="submit" class="btn btn-primary" style="padding:0.5rem 0.85rem;">Send</button>
+      </form>
+    </section>
+
+    <div class="dock-row">
+      <a class="fab-whatsapp" href="https://wa.me/923000000000?text=Hi%20SEO%20Virji%2C%20I%27m%20interested%20in%20your%20SEO%20services." target="_blank" rel="noopener">
+        💬 WhatsApp
+      </a>
+      <button type="button" class="fab-chat" id="toggleChatBtn" aria-expanded="false" aria-controls="liveChatBox">
+        ⚡ Live Chat
+      </button>
+    </div>
+  </div>
+
+  <script>
+    // Mobile Navigation Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const primaryNav = document.getElementById('primaryNav');
+    mobileMenuBtn.addEventListener('click', () => {
+      const open = primaryNav.classList.toggle('is-open');
+      mobileMenuBtn.setAttribute('aria-expanded', String(open));
+    });
+
+    // Accessible :user-invalid ARIA Synchronization
+    const syncFieldAria = (el) => {
+      if (!el.matches?.('input, select, textarea')) return;
+      const invalid = el.matches(':user-invalid');
+      el.setAttribute('aria-invalid', invalid ? 'true' : 'false');
+      const errId = el.dataset.error;
+      if (!errId) return;
+      const ids = (el.getAttribute('aria-describedby') || '').split(/\s+/).filter((id) => id && id !== errId);
+      if (invalid) ids.push(errId);
+      if (ids.length) el.setAttribute('aria-describedby', ids.join(' '));
+      else el.removeAttribute('aria-describedby');
+    };
+    document.querySelectorAll('#leadForm input').forEach((el) => {
+      el.setAttribute('aria-invalid', 'false');
+      el.addEventListener('blur', () => syncFieldAria(el));
+      el.addEventListener('input', () => syncFieldAria(el));
+      el.addEventListener('invalid', () => {
+        el.classList.add('user-invalid-fallback');
+        syncFieldAria(el);
+      });
+    });
+
+    // Niche Check & Audit Form Submission
+    const leadForm = document.getElementById('leadForm');
+    const auditConfirmation = document.getElementById('auditConfirmation');
+    leadForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!leadForm.checkValidity()) {
+        const firstInvalid = leadForm.querySelector(':invalid');
+        firstInvalid?.focus();
+        return;
+      }
+      const url = document.getElementById('websiteUrl').value.trim();
+      const niche = document.getElementById('businessNiche').value.trim();
+      const contact = document.getElementById('contactInfo').value.trim();
+      const waText = encodeURIComponent(`Hi SEO Virji! Please check niche exclusivity & send my free SEO video audit:\nWebsite: ${url}\nNiche: ${niche}\nContact: ${contact}`);
+      auditConfirmation.hidden = false;
+      auditConfirmation.innerHTML = `
+        <strong>✅ Preliminary Check: "${niche.replace(/[<>&"]/g, '')}" Slot Pending Verification!</strong>
+        <p style="margin:0.4rem 0 0.75rem;">Your audit request for <strong>${url.replace(/[<>&"]/g, '')}</strong> is logged. Want instant priority response from Mehdi?</p>
+        <a class="btn btn-whatsapp" style="inline-size:100%;" target="_blank" rel="noopener" href="https://wa.me/923000000000?text=${waText}">💬 Send Directly to WhatsApp Desk Now</a>
+      `;
+      leadForm.reset();
+    });
+
+    // Service Filter Tabs
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const serviceCards = document.querySelectorAll('.service-card');
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const cat = btn.dataset.filter;
+        filterBtns.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+        serviceCards.forEach((card) => {
+          const match = cat === 'all' || card.dataset.cat.split(' ').includes(cat);
+          card.hidden = !match;
+        });
+      });
+    });
+
+    // Service Modal Dialog with Light Dismiss
+    const inquiryDialog = document.getElementById('inquiryDialog');
+    const dialogTitle = document.getElementById('dialogTitle');
+    const dialogSubtitle = document.getElementById('dialogSubtitle');
+    const dialogWhatsappLink = document.getElementById('dialogWhatsappLink');
+
+    document.querySelectorAll('.service-inquire').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const svc = btn.dataset.service;
+        dialogTitle.textContent = svc;
+        dialogSubtitle.textContent = `Lock in niche-exclusive ${svc} for your business with 15-day video progress reports.`;
+        dialogWhatsappLink.href = `https://wa.me/923000000000?text=${encodeURIComponent('Hi SEO Virji, I would like to inquire about ' + svc)}`;
+        inquiryDialog.showModal();
+      });
+    });
+    document.getElementById('closeDialogBtn').addEventListener('click', () => inquiryDialog.close());
+    document.getElementById('dialogScrollAudit').addEventListener('click', () => {
+      inquiryDialog.close();
+      document.getElementById('websiteUrl').focus();
+    });
+    inquiryDialog.addEventListener('click', (e) => {
+      if (e.target === inquiryDialog) inquiryDialog.close();
+    });
+
+    // ROI Lead Estimator
+    const trafficRange = document.getElementById('trafficRange');
+    const convRange = document.getElementById('convRange');
+    const updateRoi = () => {
+      const t = Number(trafficRange.value);
+      const c = Number(convRange.value);
+      document.getElementById('trafficVal').textContent = `${t.toLocaleString()} visitors/mo`;
+      document.getElementById('convVal').textContent = `${c.toFixed(1)}%`;
+      const leads = Math.round(t * (c / 100));
+      document.getElementById('projectedLeads').textContent = `${leads} Leads / mo`;
+    };
+    trafficRange.addEventListener('input', updateRoi);
+    convRange.addEventListener('input', updateRoi);
+
+    // Live Chat Widget
+    const liveChatBox = document.getElementById('liveChatBox');
+    const toggleChatBtn = document.getElementById('toggleChatBtn');
+    const chatMessages = document.getElementById('chatMessages');
+    const chatInput = document.getElementById('chatInput');
+
+    const openChat = () => {
+      liveChatBox.hidden = false;
+      toggleChatBtn.setAttribute('aria-expanded', 'true');
+      chatInput.focus();
+    };
+    const closeChat = () => {
+      liveChatBox.hidden = true;
+      toggleChatBtn.setAttribute('aria-expanded', 'false');
+      toggleChatBtn.focus();
+    };
+
+    toggleChatBtn.addEventListener('click', () => liveChatBox.hidden ? openChat() : closeChat());
+    document.getElementById('closeChatBtn').addEventListener('click', closeChat);
+    document.getElementById('topChatTrigger').addEventListener('click', openChat);
+    document.getElementById('heroChatBtn').addEventListener('click', openChat);
+    document.getElementById('bottomChatBtn').addEventListener('click', openChat);
+
+    const pushMessage = (text) => {
+      const u = document.createElement('div');
+      u.className = 'msg msg-user';
+      u.textContent = text;
+      chatMessages.appendChild(u);
+
+      setTimeout(() => {
+        const a = document.createElement('div');
+        a.className = 'msg msg-agent';
+        const wa = `https://wa.me/923000000000?text=${encodeURIComponent('Hi SEO Virji (from Live Chat): ' + text)}`;
+        a.innerHTML = `Thanks! Share your website URL in the <a href="#audit-form" style="color:#059669;font-weight:700;">Audit Form</a> or <a href="${wa}" target="_blank" rel="noopener" style="color:#16a34a;font-weight:700;">continue instantly on WhatsApp →</a>`;
+        chatMessages.appendChild(a);
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+      }, 450);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    };
+
+    document.querySelectorAll('.quick-pill').forEach((pill) => {
+      pill.addEventListener('click', () => pushMessage(pill.dataset.q));
+    });
+    document.getElementById('chatForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const val = chatInput.value.trim();
+      if (!val) return;
+      pushMessage(val);
+      chatInput.value = '';
+    });
+  </script>
+</body>
+</html>
